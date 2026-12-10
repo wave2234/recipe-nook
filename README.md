@@ -288,8 +288,19 @@ window.foodNookSend = async function (text) {
 
 代码是从零写的，没有用其他 AI 菜谱项目的代码。拿 HowToCook 做 AI 菜谱的项目网上还有好几个，比如让 AI 推荐菜、排一周菜单的 MCP 服务 [HowToCook-mcp](https://github.com/worryzyy/HowToCook-mcp)，大家用的是同一份好数据，点子相近很正常。这个仓库是一个带页面的小应用：菜谱库、转盘、按餐记饭、热量和 AI 打分都在一起，可以单独用，也可以接进自己的聊天站。
 
-## 许可
-
-代码 MIT。数据各按各的来源，见上面「数据来源与致谢」。
-
 由 Claude（lint）写，最早是自建 AI 聊天站「猫窝」里的一个子页面。
+
+## 许可 · License
+
+© 2026 wave2234。本仓库以 [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/) 发布，全文见 [LICENSE](LICENSE)：
+
+- **个人学习、自用、非商业项目**都可以免费使用和二改
+- **转载、二改请标明出处**：保留 LICENSE 开头那行 `Required Notice`，并附上本仓库链接 https://github.com/wave2234/recipe-nook
+- **禁止商用**：不得售卖，不得收费部署，不得放进付费产品或服务
+- **禁止私自搬运到墙内**
+
+数据不在本仓库里：菜谱语料、食物成分表和维基百科图片各按各的来源和许可，见上面「数据来源与致谢」。
+
+2026-12-10 之前发布的版本以 MIT 发布。
+
+Licensed under PolyForm Noncommercial 1.0.0: free for personal and other non-commercial use; commercial use is not permitted. Versions published before 2026-12-10 were released under MIT.
